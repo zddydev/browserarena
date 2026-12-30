@@ -64,6 +64,10 @@ const PRICING: Record<string, { unit: UnitPricing }> = {
   SPECSTREAM: {
     unit: { ratePerHour: 0.1, billing: "per_second", minimumSeconds: 0, perSessionCreationFee: 0 },
   },
+  // $0.08/hour Pro+ ($0.10/hour Starter), billed by the second (zddy.dev/pricing/).
+  ZDDY: {
+    unit: { ratePerHour: 0.08, billing: "per_second", minimumSeconds: 1, perSessionCreationFee: 0 },
+  },
 };
 
 function computeUnitCost(pricing: UnitPricing, durationSeconds: number): number {
